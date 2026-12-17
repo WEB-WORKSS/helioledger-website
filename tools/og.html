@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Renders src/assets/img/og-image.png (1200x630) with a headless browser. See README. Figures match the demo's fictional sample portfolio at default settings. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Source+Sans+3:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+  body{background:#f5f4ee;font-family:"Source Sans 3",sans-serif;color:#14211f;position:relative}
+  .slab{position:absolute;right:0;top:0;width:540px;height:630px;background:#0f2a26;border-radius:48px 0 0 48px;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}
+  .wrap{position:absolute;left:72px;top:56px;width:570px}
+  .brand{display:flex;align-items:center;gap:14px;font:800 40px/1 "Sora",sans-serif;letter-spacing:-.03em}
+  .brand b{color:#0f7b5f;font-weight:800}
+  h1{font:800 66px/1.04 "Sora",sans-serif;letter-spacing:-.04em;margin:42px 0 24px}
+  h1 em{color:#0f7b5f;font-style:normal}
+  p{font-size:24px;line-height:1.4;color:#2d3d3a;margin:0}
+  .pill{position:absolute;left:72px;bottom:54px;background:#fff;border:1px solid #dcdbd0;border-radius:10px;padding:12px 22px;font-weight:600;font-size:19px;display:flex;align-items:center;gap:12px}
+  .pill i{width:12px;height:12px;border-radius:50%;background:#ff8a3d;box-shadow:0 0 0 5px #ffe8d6}
+  .card{position:absolute;right:56px;top:58px;width:440px;background:#fff;border-radius:18px;padding:20px 22px;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
+  .t{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#5a6866;margin-bottom:14px}
+  .tag{background:#0f2a26;color:#ffb27a;border-radius:6px;padding:5px 9px;font:500 12px "JetBrains Mono",monospace;letter-spacing:.06em}
+  .counts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+  .counts div{background:#f5f4ee;border-radius:8px;padding:10px}
+  .counts b{display:block;font:600 22px/1 "JetBrains Mono",monospace;margin-bottom:5px}
+  .counts span{font-size:13px;color:#5a6866}
+  .c-f b{color:#b42318}.c-g b{color:#8a3a06}.c-r b{color:#0f7b5f}
+  .r{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:8px 10px;border-radius:8px;background:#f5f4ee;margin-top:6px}
+  .r b{display:block;font-size:16px}.r small{color:#5a6866;font-size:13px}
+  .r .n{font:600 15px "JetBrains Mono",monospace}
+  .v{font:600 11px "JetBrains Mono",monospace;letter-spacing:.05em;padding:4px 8px;border-radius:6px}
+  .ok{background:#e0f0da;color:#0f5a39}.un{background:#fde2df;color:#7d1a12}
+</style></head>
+<body>
+  <div class="slab"></div>
+  <div class="wrap">
+    <div class="brand"><svg width="50" height="50" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0f2a26"/><path d="M9.5 18a6.5 6.5 0 0 1 13 0z" fill="#ff8a3d"/><path d="M16 6.2v2.2M8.3 9.6l1.5 1.5M23.7 9.6l-1.5 1.5M5.6 15.4h2M24.4 15.4h2" stroke="#ff8a3d" stroke-width="1.6" stroke-linecap="round"/><path d="M6 21h20M9 25h14" stroke="#7fd8b6" stroke-width="1.8" stroke-linecap="round"/></svg><span>Helio<b>ledger</b></span></div>
+    <h1>Proof your solar is <em>paying you back.</em></h1>
+    <p>Promised output and savings against what really happened, across every site and inverter brand, for businesses in Nigeria.</p>
+  </div>
+  <div class="pill"><i></i>In development &middot; pilot partners wanted</div>
+  <div class="card">
+    <div class="t"><span>Palmview Group &middot; November 2026</span><span class="tag">DEMO DATA</span></div>
+    <div class="counts"><div class="c-f"><b>5 of 7</b><span>sites need action</span></div><div class="c-g"><b>&#8358;3.68m</b><span>savings lost</span></div><div class="c-r"><b>&#8358;633k</b><span>to recover</span></div></div>
+    <div class="r"><div><b>Ikeja supermarket</b><small>Lagos &middot; 120 kWp</small></div><span class="n">98%</span><span class="v ok">ON TRACK</span></div>
+    <div class="r"><div><b>Wuse branch</b><small>Abuja &middot; 80 kWp</small></div><span class="n">86%</span><span class="v un">NEEDS ACTION</span></div>
+    <div class="r"><div><b>Ibadan factory</b><small>Ibadan &middot; 400 kWp</small></div><span class="n">87%</span><span class="v un">NEEDS ACTION</span></div>
+    <div class="r"><div><b>Kano depot</b><small>Kano &middot; 149.6 kWp</small></div><span class="n">79%</span><span class="v un">NEEDS ACTION</span></div>
+  </div>
+</body></html>

@@ -1,0 +1,12 @@
+{
+  "name": "helioledger-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public website and in-browser demo for Helioledger",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node serve.mjs 4333"
+  },
+  "engines": { "node": ">=18" }
+}
