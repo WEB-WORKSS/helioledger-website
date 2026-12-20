@@ -9,8 +9,8 @@ Change these in `src/config.json`, then run `node build.mjs`.
 | Item | Current value | Why it matters |
 |---|---|---|
 | **Founders** | Oyinkansola Adeboye, Founder & CEO | You named the founder; the title "Founder & CEO" is my default, so correct it if needed. The concept document is credited to a different author, who is not listed as a founder; add anyone else who should be. The name appears on the home page, About (`#team`), the footer and the structured data. A LinkedIn URL, photo and short bio are optional; add them in `src/config.json`. |
-| **Domain** | `helioledger.site` | A registrar check on 17 Dec 2026 showed `helioledger.site`, `gethelioledger.site` and `helioledgerhq.site` all **available** at US$1.98 for the first year. `helioledger.site` is a working value and has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
-| **Business email** | `hello@helioledger.site` | A working value only. It must be a real mailbox on that domain. |
+| **Domain** | `helioledger.top` | In your Spaceship account (registered 17 Dec 2026; auto-renew **off**, expires 17 Dec 2027). It has no web records yet, so the address does not open a site until it is connected to a host such as Vercel. `helioledger.site` was only a working value and was not bought. |
+| **Business email** | `oyinkansola@helioledger.top` | Chosen by you on 20 Dec 2026. Not set up yet: create the mailbox (or forwarding) on `helioledger.top` before using it on forms or the AWS application. |
 | **Company LinkedIn** | none | The concept mentions LinkedIn pages; none was verified, so none is linked. Add the URL once the page exists. |
 | **Legal entity and country** | none | These are shown once provided. Until a country is set, the Terms have no governing-law clause. |
 | **Name** | Helioledger | Similar names exist (for example Helio Corporation, and Helio, a crypto payments product). A trademark check is advisable. |
@@ -80,7 +80,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 
 Every page and all the metadata read from `config.json`. These facts are the same everywhere:
 
-- Helioledger · www.helioledger.site · hello@helioledger.site
+- Helioledger · www.helioledger.top · oyinkansola@helioledger.top
 - founded 2026 · product in development · no customers · first market Nigeria
 - AWS services proposed only · prices not set · findings are evidence; decisions are the business's
 

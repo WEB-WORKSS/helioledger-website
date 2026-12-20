@@ -2,8 +2,8 @@
   "_readme": "Single source of truth for company facts. Every page, the metadata and the structured data read from here. Leave a field empty and the build leaves that content off the site instead of inventing it.",
 
   "name": "Helioledger",
-  "domain": "helioledger.site",
-  "email": "hello@helioledger.site",
+  "domain": "helioledger.top",
+  "email": "oyinkansola@helioledger.top",
   "foundedYear": 2026,
 
   "legalName": "",
